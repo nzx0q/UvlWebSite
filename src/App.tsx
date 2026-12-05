@@ -2,7 +2,6 @@ import { useState, type ReactNode } from "react";
 import {
   ArrowDown,
   ArrowUpRight,
-  ArrowUpRight,
   Check,
   Code,
   Menu,
