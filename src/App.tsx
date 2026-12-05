@@ -4,7 +4,7 @@ import {
   ArrowDownRight,
   ArrowUpRight,
   Check,
-  Github,
+  Code2,
   Menu,
   X
 } from "lucide-react";
@@ -54,12 +54,12 @@ function HeroArtwork() {
       </div>
       <motion.div
         className="orbit orbit--outer"
-        animate={{ rotate: reducedMotion ? -24 : 336 }}
+        animate={{ rotate: reducedMotion ? 0 : 360 }}
         transition={{ duration: 34, ease: "linear", repeat: Infinity }}
       />
       <motion.div
         className="orbit orbit--inner"
-        animate={{ rotate: reducedMotion ? 28 : -332 }}
+        animate={{ rotate: reducedMotion ? 0 : -360 }}
         transition={{ duration: 27, ease: "linear", repeat: Infinity }}
       />
       <div className="orb-core">
@@ -186,7 +186,7 @@ function App() {
                   Смотреть профиль <ArrowDownRight size={17} />
                 </a>
                 <a className="text-link" href="https://github.com/nzx0q" target="_blank" rel="noreferrer">
-                  <Github size={17} /> GitHub
+                  <Code2 size={17} /> GitHub
                 </a>
               </motion.div>
             </div>
@@ -323,7 +323,7 @@ function App() {
 
               <Reveal className="social-list" delay={0.12}>
                 <a className="social-link" href="https://github.com/nzx0q" target="_blank" rel="noreferrer">
-                  <span className="social-icon"><Github size={22} /></span>
+                  <span className="social-icon"><Code2 size={22} /></span>
                   <span className="social-copy">
                     <span className="mono social-label">CODE / PROJECTS</span>
                     <strong>GitHub <span>@nzx0q</span></strong>
