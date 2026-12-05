@@ -410,7 +410,7 @@ a:focus-visible {
   left: 50%;
   border: 1px solid rgba(255, 255, 255, 0.37);
   border-radius: 50%;
-  transform: translate(-50%, -50%);
+  translate: -50% -50%;
 }
 
 .orbit--outer {
