@@ -1,10 +1,10 @@
 import { useState, type ReactNode } from "react";
 import {
   ArrowDown,
-  ArrowDownRight,
+  ArrowUpRight,
   ArrowUpRight,
   Check,
-  Code2,
+  Code,
   Menu,
   X
 } from "lucide-react";
@@ -183,10 +183,10 @@ function App() {
                 transition={{ duration: reducedMotion ? 0 : 0.7, delay: 0.58 }}
               >
                 <a className="button button-dark" href="#about">
-                  Смотреть профиль <ArrowDownRight size={17} />
+                  Смотреть профиль <ArrowUpRight size={17} />
                 </a>
                 <a className="text-link" href="https://github.com/nzx0q" target="_blank" rel="noreferrer">
-                  <Code2 size={17} /> GitHub
+                  <Code size={17} /> GitHub
                 </a>
               </motion.div>
             </div>
@@ -323,7 +323,7 @@ function App() {
 
               <Reveal className="social-list" delay={0.12}>
                 <a className="social-link" href="https://github.com/nzx0q" target="_blank" rel="noreferrer">
-                  <span className="social-icon"><Code2 size={22} /></span>
+                  <span className="social-icon"><Code size={22} /></span>
                   <span className="social-copy">
                     <span className="mono social-label">CODE / PROJECTS</span>
                     <strong>GitHub <span>@nzx0q</span></strong>
@@ -336,7 +336,7 @@ function App() {
                     <span className="mono social-label">HANDLE / COPY</span>
                     <strong>{copied ? "Скопировано" : "Скопировать @nzx0q"}</strong>
                   </span>
-                  {copied ? <Check className="social-arrow copied" size={21} /> : <ArrowDownRight className="social-arrow" size={21} />}
+                  {copied ? <Check className="social-arrow copied" size={21} /> : <ArrowUpRight className="social-arrow" size={21} />}
                 </button>
                 <div className="social-placeholder">
                   <span className="mono">MORE LINKS</span>
